@@ -1,4 +1,4 @@
-FROM nginxinc/nginx-unprivileged:alpine
+FROM nginx/nginx-unprivileged:alpine
 
 # Sitio estático: sin build. Se sirve tal cual.
 # uid=101 (nginx) debe poder leer HTML, assets y la config.
